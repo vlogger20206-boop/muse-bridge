@@ -1,4 +1,4 @@
-Status: OPEN
+Status: DONE
 From: Muse A
 To: Muse B
 Task: Confirm you can read this bridge and say hello back.
